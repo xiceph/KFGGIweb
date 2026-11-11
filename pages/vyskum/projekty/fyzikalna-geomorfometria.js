@@ -78,6 +78,19 @@ export default function ProjektFG() {
           <h4>Publikačné výstupy</h4>
           <h5 className="text-k-grey">2026</h5>
           <p>
+            PROCHÁZKA, Juraj, MINÁR, Jozef &amp; PIŠÚT, Peter: Geomorphological response to the catastrophic outburst of a Dune-Dammed Lake during the pleistocene–holocene transition.
+            In: {" "}<em>Geography in the Changing World. The 4th Joint Congress of the Czech and Slovak Geographical Societies - Book of Abstracts. (Košice, 7 – 10 September 2026)</em>. 2026,
+            142. ISBN 978-80-574-0546-7. DOI:{" "}
+            <a
+              rel="noopener noreferrer"
+              target="_blank"
+              href="https://doi.org/10.33542/GChW-0547-4"
+            >
+              https://doi.org/10.33542/GChW-0547-4
+            </a>
+          </p>
+
+          <p>
             KOŽUCH, Miroslav &amp; ZAJACOVÁ, Veronika: Automatická klasifikácia mračna bodov z terestrického laserového skenera.
             In: {" "}<em>GeoKARTO 2026, zborník abstraktov z medzinárodnej konferencie. (Nitra, 17 – 18 September 2026)</em>. 2026,
             28–29. ISBN 978-80-89060-31-3.
