@@ -74,6 +74,12 @@ function IndexPage( props ) {
           <div className="divide-y divide-k-xl-gray">
 
             <div className="py-4 first:pt-0">
+              <h5 className="font-bold my-1">Výročie expedície „Afrika 77“</h5>
+              <div className="mb-2">9. decembra 2026 uplynulo 50 rokov od začiatku Prírodovedeckej expedície „Afrika 77“ – prvej slovenskej komplexnej akademickej výpravy väčšieho rozsahu.<br/>Viac informácií v <a href="docs/Afrika77.pdf" target="_blank">pdf dokumente</a>.
+              </div>
+            </div>
+
+            <div className="py-4 first:pt-0">
               <h5 className="font-bold my-1">Geovedná exkurzia</h5>
               <div className="mb-2">Katedra pripravuje geovednú exkurziu TRANSYLVANIA 2027 v čase 14. – 19. júna 2027 (6 dní)<br/>Viac informácií v <a href="docs/geo2027.pdf" target="_blank">pdf dokumente</a>.
               </div>
